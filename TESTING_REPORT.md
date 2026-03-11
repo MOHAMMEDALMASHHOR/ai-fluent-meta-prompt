@@ -2,7 +2,7 @@
 
 **Contributor:** Mohammed Mashhor Almashhor
 **Student Number:** 9211118091
-**Background:** Computer Engineering Student, Częstochowa University of Technology (Erasmus+)
+**Background:** Software Engineering Student, Samsun University 
 
 ---
 
